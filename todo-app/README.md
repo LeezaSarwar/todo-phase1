@@ -111,7 +111,7 @@ todo-app/
 
 ## 🔗 Links
 
-- **GitHub:** https://github.com/yourusername/todo-app
+- **GitHub:** https://github.com/LeezaSarwar/todo-phase1
 - **Phase 1 Demo:** [Link to video]
 - **Phase 2 Live:** [Coming soon]
 
@@ -129,4 +129,5 @@ This project follows **Spec-Driven Development (SDD)**:
 ## 👨‍💻 Author
 [Leeza Sarwar]
 
-- GitHub: [@yourusername](https://github.com/LeezaSarwar)
+- GitHub: [https://github.com/LeezaSarwar](https://github.com/LeezaSarwar)
+- Linkedin: [https://www.linkedin.com/in/leeza-sarwar/]
